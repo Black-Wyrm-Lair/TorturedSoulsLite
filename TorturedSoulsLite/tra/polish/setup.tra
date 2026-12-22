@@ -1,0 +1,799 @@
+// components, warning
+@1000 = ~Tortured Souls Lite mod do BG II EE i EET~
+@1010 = ~Tortured Souls Lite: Miejsce pojawienia się Kachiko~
+@1011 = ~W Lochach Irenicusa (oryginalnie)~
+@1012 = ~Po rozmowie z Renalem~
+@1020 = ~Tortured Souls Lite: Portret Kachiko~
+@1021 = ~Oryginalny (poemmaker2)~
+@1022 = ~1. alternatywny (Enkida)~
+@1023 = ~2. alternatywny~
+@1030 = ~Tortured Souls Lite: Udźwiękowienie Kachiko~
+@1031 = ~Standardowe~
+@1032 = ~Tradycyjne~
+@1040 = ~Tortured Souls Lite: Polski dubbing wypowiedzi Kachiko~
+@1050 = ~Tortured Souls Lite: Portrety dla postaci na Wyspie~
+@1060 = ~Tortured Souls Lite: Zawartość łącząca z innymi modami~
+@1061 = ~Kompatybilność z Alternatives...~
+@1100 = ~Proszę zainstalować najpierw główny komponent modyfikacji Tortured Souls~
+
+@3    = ~Po tym jak Saemon Havarian zakończył swe inkantacje, staliście kilka minut w oczekiwaniu. Statek, gotowy do żeglugi, wciąż cumował w dokach Athkatli... Już mieliście z westchnieniem podziękować bogom, że przynajmniej nie zamieniono was w ropuchy oraz zażądać zwrotu pieniędzy od chytrego marynarza, gdy nagle wśród załogi zapanowało poruszenie, wszyscy skierowali swój wzrok na wschód. Kiedy i twój wzrok do nich dołączył, oczom twoim ukazała się szara, mknąca prosto w stronę "Gallante", chmura. Kilku marynarzy wyskoczyło za burtę. Ktoś za twoimi plecami wyszeptał: "więc tak wygląda przeznaczenie?" i splunął obficie na pokład. Wtedy świat spowiła całkowicie szara mgła i wszyscy poczuli, że przemieszczają się z olbrzymią prędkością... Niemożliwym było jednak określenie kierunku czy upływu czasu... Powoli opuszczała cię świadomość... która następnie, po czasie wydającym się krótką chwilą, wróciła. Statek wpływa na płyciznę w zacisznej zatoce przy kamienistej plaży, a do ciebie niepewnym krokiem zbliża się kapitan Havarian...~ [LEKTS01]
+@4    = ~ROZDZIAŁ 4
+
+Po kilku godzinach spokojnej żeglugi dostrzegasz na horyzoncie lśniący diadem. To portal! Saemon spowalnia „Gallante”. Twój doświadczony kapitan nerwowo wprowadza statek we wrota czasu. „Athkatla” powtarza jednostajnie... i waszym oczom ukazuje się znajomy port... Jednak nie cumujecie w nim, ale obieracie kurs prosto na Brynnlaw.
+
+Bodhi dotrzymała słowa. Podróż przebiega spokojnie i jeśli waszym kursem płyną inne statki, to na pewno utrzymują bezpieczną odległość. Odpoczywasz w spokoju. Wkrótce na horyzoncie pojawia się okazała wyspa. Wyglądałaby dość przyjemnie, gdyby nie rozciągający się nad nią ponury cień. Przytułek Czarowięzy wychyla się znad urwiska.~ [LEKTS02]
+@5    = ~ROZDZIAŁ 4
+
+Po kilku godzinach spokojnej żeglugi dostrzegasz na horyzoncie lśniący diadem. To portal! Saemon spowalnia „Gallante”. Twój doświadczony kapitan nerwowo wprowadza statek we wrota czasu. „Athkatla” powtarza jednostajnie... i waszym oczom ukazuje się znajomy port... Jednak nie cumujecie w nim, ale obieracie kurs prosto na Brynnlaw.
+
+Aran Linvail i Sime okazali się godni zaufania. Podróż przebiega spokojnie i jeśli waszym kursem płyną inne statki, to na pewno utrzymują bezpieczną odległość. Odpoczywasz w spokoju. Wkrótce na horyzoncie pojawia się okazała wyspa. Wyglądałaby dość przyjemnie, gdyby nie rozciągający się nad nią ponury cień. Przytułek Czarowięzy wychyla się znad urwiska.~ [LEKTS03]
+@6    = ~Kachiko i Yoshimo podróżowali razem przez Faerûn wiele lat po tym, jak opuścili drużynę, którą dowodził <CHARNAME>. Byli uwielbiani gdziekolwiek się pojawili, dzięki swojemu nieposkromionemu duchowi i gotowości do pomagania wszystkim w potrzebie. Przez wiele lat całym ich majątkiem były plecaki i kilka torb. Plotki głoszą, że Yoshimo i Kachiko byli agentami w służbie Harfiarzy. Według innych, nikomu nie służyli. 
+
+Rodzina Hashimoto najpierw się podwoiła, a następnie potroiła i wszystkie ich dzieci dorastały podczas tej niekończącej się rodzinnej odysei. Pierworodne dziecię dostało imię <CHARNAME>, dla uczczenia pamięci dawnego towarzysza. Yoshimo i Kachiko nigdy nie powrócili na Kozakurę, upadek ich rodzin był dla nich zbyt wielkim ciężarem. Ostatecznie, powrócili do Athkatli. Yoshimo jest teraz właścicielem „Targu Przygody”, a mały dom Hashimoto w Dzielnicy mostów wypełniony jest wnukami i wszelkiego rodzaju wędrowcami.~ ~Kachiko i Yoshimo podróżowali razem przez Faerûn wiele lat po tym, jak opuścili drużynę, którą dowodziła <CHARNAME>. Byli uwielbiani gdziekolwiek się pojawili, dzięki swojemu nieposkromionemu duchowi i gotowości do pomagania wszystkim w potrzebie. Przez wiele lat całym ich majątkiem były plecaki i kilka torb. Plotki głoszą, że Yoshimo i Kachiko byli agentami w służbie Harfiarzy. Według innych, nikomu nie służyli. 
+
+Rodzina Hashimoto najpierw się podwoiła, a następnie potroiła i wszystkie ich dzieci dorastały podczas tej niekończącej się rodzinnej odysei. Pierworodne dziecię dostało imię <CHARNAME>, dla uczczenia pamięci dawnej towarzyszki. Yoshimo i Kachiko nigdy nie powrócili na Kozakurę, upadek ich rodzin był dla nich zbyt wielkim ciężarem. Ostatecznie, powrócili do Athkatli. Yoshimo jest teraz właścicielem „Targu Przygody”, a mały dom Hashimoto w Dzielnicy mostów wypełniony jest wnukami i wszelkiego rodzaju wędrowcami.~
+@7    = ~Arena~
+@8    = ~Statuetka symbolizuje boginię Waukeen. Przedstawia piękną młodą kobietę z rozpostartymi dłońmi.~
+@9    = ~Te półki są zapchane księgami traktującymi o rzemiośle i handlu w Kara-Tur.~
+@10   = ~Te schody są zablokowane~
+@11   = ~Te przejście jest magicznie zapieczętowane. Nie możesz wejść na arenę walk bez specjalnego pozwolenia.~
+@12   = ~Naładowany topór bojowy +3~
+@13   = ~Na całej powierzchni tej wykonanej po mistrzowsku broni wyryte są maleńkie runy mocy. To oczywiste, że wytworzenie tego przedmiotu zajęło wiele czasu i kosztowało wiele wysiłku. Runy emanują delikatnym, niebieskim blaskiem, choć nie można tego dostrzec na pierwszy rzut oka.
+
+PARAMETRY:
+
+Specjalne:
+– 25% szans przy każdym trafieniu na ogłuszenie celu na 4 rundy
+– 50% szans przy trafieniu na zadanie celowi dodatkowych 1k3 obrażeń od elektryczności
+
+Obrażenia: 1k8 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 7
+Rodzaj biegłości: topór
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 10
+
+Waga: 7~
+@14   = ~Pas Stromnosa~
+@15   = ~Mistrz zauroczeń Presdon z Bezmiaru stworzył ten pas kilkaset lat temu dla swego ochroniarza Dendesa Grymaśnego. Ten z kolei nazwał szeroki pas imieniem wzgórzowego olbrzyma, który prawie pozbawił go życia w trakcie poszukiwań komponentów do zaklęcia. Dendes poniósł śmierć, broniąc Presdona przed rywalizującymi z nim magami w pobliżu Ordulin.
+
+PARAMETRY:
+
+Specjalne:
+– Siła: 20
+
+Waga: 2~
+@16   = ~Miłość Czarnej Bess~
+@17   = ~Straszliwa broń, stworzona przez piękną, a zarazem okrutną czarodziejkę, czcicielkę pani nieszczęść Beshaby. Na imię miała Redani. Znana była ze swych mocy magicznych. Miłość Czarnej Bess przekazywała swemu ulubionemu adoratorowi w dowolnym momencie. Jej kochankowie nie wiedzieli jednak, że na morgenszternie kładła zawsze Pierścień Gotowości, przez co udawało jej się zachować pierścień pojednania na specjalną okazję. Kiedy znudziła się kochankami, a z reguły tak się działo, wówczas wręczała pierścień pojednania nowemu kochankowi, zlecając mu zabójstwo byłego kochanka. Nowy kochanek musiał tylko wezwać pierścień, a morgensztern sam doń przylatywał.
+
+Na swoje nieszczęście, Redani została zamordowana, kiedy powierzyła zabójstwo poprzedniego kochanka niewłaściwemu człowiekowi. Gural z Chessenty, dobrze zakonspirowany kapłan Hoara, zobowiązał się pomścić pewnego człowieka, którego czaszkę znalazł na skraju gościńca. Pech Redani polegał na tym, że kapłani Hoara zrobią wszystko, aby pomścić zmarłych, nawet gdyby to oznaczało ożywienie jej wszystkich zmarłych kochanków, którzy rozerwaliby ją na strzępy.
+
+PARAMETRY:
+
+Specjalne:
+– 10% wszystkich trafień sprawia, że cel traci 4 punkty szczęścia i wpada w panikę na 16 rund
+
+Obrażenia: 2k6 +5
+TraK0: +4
+Typ obrażeń: obuchowe
+Opóźnienie: 4
+Rodzaj biegłości: cep bojowy/morgensztern
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 11
+
+Waga: 10~
+@18   = ~Bierka~
+@19   = ~Biały goniec~
+@20   = ~Szachy to jedna z „czterech uniwersalnych gier” (pozostałe to warcaby, kości oraz karty do talisa). Wielu uważa, że szachy to najbardziej intrygująca i skomplikowana z tych czterech gier. Pionki, figury szachowe oraz szachownice często wytwarzane są z szerokiego asortymentu. Do najczęściej używanych materiałów, z jakich się je wytwarza należą marmur, drewno i kość słoniowa.~
+@21   = ~Ta figura szachowa to biały goniec, wykonany ze steatytu. Jest to jedna z wielu zaginionych figurek pochodzących z legendarnych zestawów szachowych Niri Aluda. Niri Alud był magiem z Tethyru, który uwielbiał grę w szachy. Często podróżował wraz z szachami. Pragnął umiejętności błyskawicznego przyzywania sprzymierzeńców bez zdradzania swych zamiarów. Z tego powodu stworzył szeroką gamę zestawów do gry w szachy w różnych kolorach, które przywoływały sztuczne, podobne do golemów automaty do wspierania go w walkach. Prawie wszystkie zestawy do gry w szachy Niri Aluda zaginęły, kiedy został zaatakowany przez jeźdźców pustyni w Calimshanie. Jeźdźcy, nie wiedzący nic na temat magii, nie zwrócili uwagi na tonące w piasku pustyni szachy. Te zestawy, które zabrali, zostały wkrótce rozdzielone, a poszczególne figurki i pionki przebyły setki mil, czy to jako towar handlowy, czy to łup złodziejski. Poszukiwacze skarbów wciąż ich poszukują.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Przyzywa podobnego do 10-poziomowego kapłana sprzymierzeńca, raz dziennie
+Czas działania: 1 tura
+
+Waga: 1~
+@22   = ~Ostrze nocy~
+@23   = ~Ta broń była używana przez najbardziej znaną w Kara-Tur zabójczynię, której imienia nie poznał nikt, prócz imperatora. Była najlepszym złodziejem, jakiego świat kiedykolwiek widział. Tę potężną broń otrzymała po wykonaniu serii udanych misji dla imperatora, który zdecydował, że jest godna ostrza, które zostało wykonane przez najlepszych kowali imperatora i hartowane w krwi czerwonych, czarnych, srebrnych i niebieskich smoków. Legenda mówi, że broń ta może uczynić każdego niemal równie dobrym złodziejem, jak pierwotna właścicielka, jednak z powodu silnego umagicznienia, katana ta wymaga wiele od dzierżącego i może być używana tylko przez złodzieja.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +1
+– Zręczność: +1
+– Kondycja: -1
+– Niewrażliwość na cios w plecy
+– Odporność na truciznę
+– Ochrona przed negatywną energią
+– 10% szansa przy trafieniu na wyssanie 1 poziomu ofierze (rzut obronny przeciw czarom neguje)
+
+Obrażenia: 1k10 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 4
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 6~
+@24   = ~Czarny łuk~
+@25   = ~Nieobrobiony i zakurzony łuk, stworzony jako narzędzie zemsty przez cormyrańskiego osadnika w Zachodnich Ziemiach Centralnych Faerûnu. Osadnik ów, zwany Jonanem z Suzail, był wcześniej żołnierzem, który po wielu latach kampanii w imię korony wrócił w końcu do domu, by ożenić się ze swoją dziecięcą miłością. Przez wszystkie lata służby w królewskim wojsku Jonan pozostał jej wierny. Co więcej, poczynił oszczędności. Wraz z żoną przenieśli się na zachód w nadziei na to, że znajdą jakiś skrawek ziemi przy granicy, na którym mogliby się osiedlić. Jonan zbudował dom i zaczął gospodarzyć w krainach na północ od Wrót Baldura i na wschód od Lasu Trollowej Kory. Pięć lat potem w okolicy pojawili się bandyci, którzy niszczyli wszystkie gospodarstwa w sąsiedztwie Jonana. Wreszcie napadli i na jego dom, zabijając żonę i dziecko, a jego samego pozostawiając na pewną śmierć. Jego gospodarstwo doszczętnie spalili. Parę tygodni później Jonan zrobił sobie łuk, a prochy najbliższych wtarł w drzewo, z którego sporządził łuk. Uczyniwszy to, wybrał się na krwawe żniwo, mordując każdego z bandytów tam, gdzie ich znalazł, a następnie zabijając wszystkich, którzy mieli jakikolwiek z nimi związek. Mędrcy wiodą spór co do tego, w jaki sposób łuk zyskał swoją magiczną moc. Większość jest zdania, że po śmierci Jonana, łuk zaczarował jakiś bóg. Niektórzy twierdzą, że tym bogiem był Tyr, inni, że Hoar, jeszcze inni, że Bhaal. Wszystkie te teorie zależą od tego, czy uzna się Jonana za męża sprawiedliwego, mściwego czy też skłonnego do zabójstw.
+
+PARAMETRY:
+
+Specjalne:
+– Jeden dodatkowy atak na rundę
+
+Obrażenia: +3
+TraK0: +4
+Typ obrażeń: pocisk
+Opóźnienie: 4
+Rodzaj biegłości: długi łuk
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 12
+
+Waga: 3~
+@26   = ~Buty Zapomnianych~
+@27   = ~Te pomarszczone, proste buty wykonano ze skalpów martwych szamanów orków z plemienia Śmierdzącej Łapy. Głodny władzy religijny przywódca plemienia, zwany Algrash-Widzący-W-Ciemności, rozkazał swym sługom, aby zrobili te buty. W tym celu musieli wykopać ciała jego poprzedników. Algrash zginął, kiedy sprowokował walkę z bandą ogrów. Jego buty pozostały na placu boju.
+
+PARAMETRY:
+
+Specjalne:
+– Umożliwia zapamiętanie 2 dodatkowych czarów kapłańskich poziomu 1., 2 dodatkowych poziomu 2. i 1 dodatkowego poziomu 3.
+– Podwaja szybkość poruszania się
+
+Waga: 4~
+@28   = ~Dar Edventara~
+@29   = ~Obrońca +4~
+@30   = ~Łuk kompozytowy jest podobny do długiego łuku, jedynymi wyjątkami są wykonane z więcej niż jednego typu materiału, odpowiednio cięższe łęczysko oraz analogiczna do wzrostu łucznika – ok. 2 metrów – długość. Mimo iż jest nieco wolniejszy od długiego łuku, rekompensuje to większym zasięgiem i wyższą celnością. Ten konkretny łuk został wzmocniony magicznymi właściwościami, które nadały mu wrażenie doskonałości. Ponadto jego ciężkie łęczysko wykonano z umagicznionego cedru i sosny cembryjskiej, co daje używającemu dodatkową ochronę.
+
+PARAMETRY:
+
+Specjalne:
+– Trzy dodatkowe ataki na rundę
+
+Obrażenia: +4
+TraK0: +4
+Typ obrażeń: pocisk
+Opóźnienie: 7
+Rodzaj biegłości: długi łuk
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 17
+– Zręczność: 17
+
+Waga: 8~
+@31   = ~Katana +3: Żywioł powietrza~
+@32   = ~„Żywioł powietrza” – jako jedna z czterech katan żywiołów – obdarza swego posiadacza mocą powietrza, musi on jednak szanować zwyczaje Kara-Tur. Ich nieprzestrzeganie może drastycznie zmienić los na gorsze. Tylko ci o czystym sercu mogą używać katan żywiołów.
+
+PARAMETRY:
+
+Specjalne:
+– Zręczność: +1
+– Inteligencja: +1
+– Siła: -2
+– Niewrażliwość na kwas
+– Niewrażliwość na truciznę
+– Niewrażliwość na wszelkie efekty elektryczności i wyładowań, w tym uderzenie skrzydeł
+– Żywiołaki powietrza muszą wykonać rzut obronny przeciw czarom albo zostaną całkowicie zniszczone
+
+Obrażenia: 1k10 +3, +1k10 obrażeń od elektryczności
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 1
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Zręczność: 16
+
+Waga: 2~
+@33   = ~Katana +3: Żywioł ziemi~
+@34   = ~„Żywioł ziemi” – jako jedna z czterech katan żywiołów – obdarza swego posiadacza mocą ziemi, musi on jednak szanować zwyczaje Kara-Tur. Ich nieprzestrzeganie może drastycznie zmienić los na gorsze. Tylko ci o czystym sercu mogą używać katan żywiołów.
+
+PARAMETRY:
+
+Specjalne:
+– Siła: +1
+– Kondycja: +1
+– Zręczność: -2
+– Niewrażliwość na petryfikację, polimorfię, panikę i chorobę
+– Niewrażliwość na broń obuchową i cios w plecy
+– 10% szans przy każdym trafieniu na petryfikację celu (rzut obronny przeciw petryfikacji/polimorfii neguje)
+– Żywiołaki ziemi muszą wykonać rzut obronny przeciw czarom albo zostaną całkowicie zniszczone
+
+Obrażenia: 1k10 +3, +1k10 obrażeń obuchowych
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 1
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Kondycja: 16
+
+Waga: 2~
+@35   = ~Katana +3: Żywioł ognia~
+@36   = ~„Żywioł ognia” – jako jedna z czterech katan żywiołów (prawdopodobnie najpotężniejsza, ale jednocześnie najtrudniejsza w użyciu) – obdarza swego posiadacza mocą ognia, musi on jednak szanować zwyczaje Kara-Tur. Ich nieprzestrzeganie może drastycznie zmienić los na gorsze. Tylko ci o czystym sercu mogą używać katan żywiołów. Ponadto ta konkretna katana wymaga od właściciela poszanowania naturalnej równowagi.
+
+PARAMETRY:
+
+Specjalne:
+– Siła: +1
+– Zręczność: +1
+– Mądrość: -2
+– Niewrażliwość na zauroczenie, kontrolę, zamęt i uśpienie
+– Niewrażliwość na unieruchomienie, przyspieszenie, spowolnienie i ogłuszenie
+– Odporność na ogień: 100%
+– Odporność na magiczny ogień: 100%
+– Żywiołaki ognia muszą wykonać rzut obronny przeciw czarom albo zostaną całkowicie zniszczone
+
+Obrażenia: 1k10 +3, +1k10 obrażeń od ognia
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 1
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 17
+– Zręczność: 17
+
+Waga: 2~
+@37   = ~Katana +3: Żywioł wody~
+@38   = ~„Żywioł wody” – jako jedna z czterech katan żywiołów – obdarza swego posiadacza mocą wody, musi on jednak szanować zwyczaje Kara-Tur. Ich nieprzestrzeganie może drastycznie zmienić los na gorsze. Tylko ci o czystym sercu mogą używać katan żywiołów.
+
+PARAMETRY:
+
+Specjalne:
+– Mądrość: +1
+– Charyzma: +1
+– Kondycja: -2
+– Niewrażliwość na oślepienie i uciszenie
+– Niewrażliwość na dziką magię
+– Odporność na zimno: 100%
+– Odporność na magiczne zimno: 100%
+– Istoty wampiryczne muszą wykonać rzut obronny przeciw czarom albo zostaną całkowicie zniszczone
+
+Obrażenia: 1k10 +3, +1k10 obrażeń od zimna
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 1
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Mądrość: 16
+– Charyzma: 16
+
+Waga: 2~
+@39   = ~Kamień strażniczy Nakanishi~
+@40   = ~Przy bliższych oględzinach ten kamień strażniczy wydaje się być pośledniej wartości klejnotem z kilkoma symbolami wyrzeźbionymi na zewnętrznej krawędzi.
+
+PARAMETRY:
+
+Waga: 5~
+@41   = ~Pierścień świętości II~
+@42   = ~Pierścień świętości II: „Boskie błogosławieństwo”
+
+Tego rodzaju pierścienie otrzymywali najbardziej oddani kapłani Sune, którzy wsławili się prawymi i życzliwymi czynami.
+
+PARAMETRY:
+
+Specjalne:
+– Umożliwia zapamiętanie jednego dodatkowego czaru kapłańskiego każdego poziomu od 5. do 7.
+
+Waga: 0~
+@43   = ~Wakizashi Kachiko +3~
+@44   = ~Wakizashi Kachiko +3
+
+Ten wyjątkowy miecz Kachiko otrzymała od swego ojca z okazji dojścia do pełnoletności.
+
+PARAMETRY:
+
+Specjalne:
+– Przy każdym trafieniu wysysa z celu 2 punkty Mądrości na 2 rundy (rzut obronny przeciw śmierci neguje)
+
+Obrażenia: 1k8 +3
+TraK0: +3
+Typ obrażeń: kłute
+Opóźnienie: 0
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 5
+
+Waga: 2~
+@45   = ~Wakizashi Bambusowego ducha +4~
+@46   = ~Wakizashi Bambusowego ducha +4
+
+Tę świetną klingę wakizashi cechuje niezwykła budowa. Ostrze jej wykute zostało z nieznanego, kolorowo mieniącego się metalu, podczas gdy krawędź wydaje się być wykonana z pierwszorzędnego srebra. Migoczące runy zostały wytrawione na całej długości ostrza. W czasie dokładnych oględzin runy wiją się swoim własnym życiem; niewiele jednak wiadomo o początkach tego miecza. Kachiko powiedziała, że ostrze to jest jej ulubioną bronią i zostało jej przyznane przez Bambusowego ducha ludu, który mieszka w lasach na południu Kozakury.
+
+PARAMETRY:
+
+Specjalne:
+– Regeneracja punktów życia: 1/rundę
+
+Obrażenia: 1k8 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 1
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 8
+
+Waga: 4~
+@47   = ~Srebrne bransolety Kedla~
+@48   = ~Mag ten, który za dom wybrał sobie Phlan, znany był jako „Kedl Trzech Pierścieni”, ponieważ mówiło się, że opanował technikę, dzięki której mógł nosić trzy magiczne pierścienie jednocześnie. Znano go z umiejętności umagiczniania przedmiotów oraz wytrawnego gustu, jeśli chodzi o ubrania, biżuterię i inne akcesoria. W jego szafie stale znajdowały się wypolerowane srebrne bransolety. Kedl w końcu sprzedał je, gdy potrzebował pieniędzy na jakieś potężne pierścienie. Niestety zginął kilka lat później, w czasie ataku orków na Phlan.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: 2
+
+Waga: 2~
+@49   = ~Brązowy klucz~
+@50   = ~Ozdobny klucz wykonany z brązu.
+
+PARAMETRY:
+
+Waga: 0~
+@51   = ~Miedziany klucz~
+@52   = ~Ozdobny klucz wykonany z miedzi.
+
+PARAMETRY:
+
+Waga: 0~
+@53   = ~Żelazny klucz~
+@54   = ~Skomplikowanie wyglądający klucz wykonany ze stali.
+
+PARAMETRY:
+
+Waga: 0~
+@55   = ~Elektronowy klucz~
+@56   = ~Ozdobny klucz wykonany z elektrum.
+
+PARAMETRY:
+
+Waga: 0~
+@57   = ~Złoty klucz~
+@58   = ~Ozdobny klucz wykonany ze złota.
+
+PARAMETRY:
+
+Waga: 0~
+@59   = ~Platynowy klucz~
+@60   = ~Ozdobny klucz wykonany z platyny.
+
+PARAMETRY:
+
+Waga: 0~
+@61   = ~Srebrny klucz~
+@62   = ~Ozdobny klucz wykonany ze srebra.
+
+PARAMETRY:
+
+Waga: 0~
+@63   = ~Czarny skoczek~
+@64   = ~Ta figurka szachowa to czarny skoczek, wykonany z hebanu. Jest to jedna z wielu zaginionych figurek pochodzących z legendarnych zestawów szachowych Niri Aluda. Niri Alud był magiem z Tethyru, który uwielbiał grę w szachy. Często podróżował wraz z szachami. Pragnął umiejętności błyskawicznego przyzywania sprzymierzeńców bez zdradzania swych zamiarów. Z tego powodu stworzył szeroką gamę zestawów do gry w szachy w różnych kolorach, które przywoływały sztuczne, podobne do golemów automaty do wspierania go w walkach. Prawie wszystkie zestawy do gry w szachy Niri Aluda zaginęły, kiedy został zaatakowany przez jeźdźców pustyni w Calimshanie. Jeźdźcy, nie wiedzący nic na temat magii, nie zwrócili uwagi na tonące w piasku pustyni szachy. Te zestawy, które zabrali, zostały wkrótce rozdzielone, a poszczególne figurki i pionki przebyły setki mil, czy to jako towar handlowy, czy to łup złodziejski. Poszukiwacze skarbów wciąż ich poszukują.
+
+PARAMETRY:
+
+Właściwości ładunków:
+– Przyzywa podobnego do 9-poziomowego wojownika sprzymierzeńca, raz dziennie
+Czas działania: 1 tura
+
+Waga: 1~
+@65   = ~Pierścień Wojny Hojo rodu Nakanishi~
+@66   = ~Każda kobieta-samuraj z klanów Kozakury, która brała udział w Wojnie Hojo, otrzymała własny rodzinny pierścień ochrony od jednego z Ośmiu Milionów Bogów. Ten pierścień Kachiko otrzymała od matki po osiągnięciu pełnoletności. Jest związany z jej krwią, więc nikt inny nie może korzystać z jego mocy.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Rzuty obronne: +2
+– TraK0 drugiej ręki: +2
+– Odporność na magię: +10%
+– Niewrażliwość na chorobę i truciznę
+– Skraca czas rzucania czarów o 4
+– Umożliwia zapamiętanie dwóch dodatkowych czarów maga każdego poziomu od 6. do 9.
+
+Waga: 0~
+@67   = ~Pierścień Wojny Hojo rodu Hashimoto~
+@68   = ~Sanai Hashimoto był sławnym samurajem z klanu Hashimoto i wiernym stronnikiem cesarza Tokugawy w ostatnich dniach Wojny Hojo. Cesarz przyznał mu ten pierścień w uznaniu jego czynów i lojalności. Po śmierci Sanaia pierścień odziedziczył jego syn Aino, który później przekazał go swojemu najstarszemu synowi, Yoshimo, po osiągnięciu przez niego pełnoletności. Jest związany z jego krwią, więc nikt poza Yoshimo nie może korzystać z jego mocy.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Rzuty obronne: +2
+– TraK0 drugiej ręki: +2
+– Odporność na magię: +10%
+– Regeneracja punktów życia: 1/rundę
+
+Waga: 0~
+@69   = ~Medalion półksiężycowy~
+@70   = ~Miniaturowy półksiężyc na łańcuszku.
+
+PARAMETRY:
+
+Waga: 0~
+
+@72   = ~Magiczna lina~
+@73   = ~Ta zaczarowana lina pozwala użytkownikowi wchodzić lub schodzić z dowolnej wysokości. Rozciągnie się ona na dowolną długość, a mimo to zachowa swoją wytrzymałość.
+
+PARAMETRY:
+
+Waga: 5~
+
+@75   = ~Ta broń wydaje się być ogromnym kijem z okuciem, które sprawia, że kij nabiera właściwości wekiery. Jednak tylko najsilniejsi mogą dzierżyć go w jednej ręce.
+
+PARAMETRY:
+
+Obrażenia: 2k4 +2
+TraK0: +2
+Typ obrażeń: obuchowe
+Opóźnienie: 2
+Rodzaj biegłości: kij
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 19
+
+Waga: 4~
+@76   = ~Pierścień czarów Ediona~
+@77   = ~Ostatnim właścicielem tego potężnego pierścienia był Edion, umierający nekromanta z Sembii. Wykonał go sam i dla własnych potrzeb. Pod koniec życia tak się do niego przyzwyczaił, że prawie nigdy go nie ściągał. Nosił go na tym palcu, na którym nosi się obrączkę, w imię swojej jedności ze Sztuką.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +1
+– TraK0: +2
+– Odporność na magię: +10%
+– Umożliwia zapamiętanie dwóch dodatkowych czarów maga każdego poziomu od 4. do 9.
+
+Właściwości ładunków:
+– Kamienna skóra, dwa razy dziennie
+– Ognista tarcza (niebieska), dwa razy dziennie
+– Przywołanie żywiołaka ognia, dwa razy dziennie
+
+Waga: 0~
+@78   = ~Zbrojna szata~
+@79   = ~W Krainach można odnaleźć niewielką liczbę tych cennych złotych i karmazynowych szat. Wszystkie są dziełem pewnego mistrza odrzucania o imieniu Delgam Drugostronny – zwanego tak z uwagi na jego ulubiony i nadużywany zwrot: „z drugiej jednak strony...”. Delgam powstrzymał się od wyposażenia swych przedmiotów w moce atakujące i rozmaite inne działania magiczne. W zamian za to skupił się na tym, na czym mistrzowie odrzucania skupiają się najczęściej: na obronie. Jego szaty stały się niezwykle popularne, tak że przybywali doń magowie z całego świata i domagali się, aby wykonał więcej sztuk i dla nich. Delgam wolał usunąć się w cień zapomnienia niż dogadzać żądnym władzy czarnoksiężnikom. Jego szaty pozostają jego najsłynniejszą spuścizną.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: 1
+– Odporność na obrażenia fizyczne: +10%
+
+Waga: 5~
+@80   = ~Nakrycie głowy~
+@81   = ~Kaptur łotrzyka~
+@82   = ~Magiczne nakrycia głowy mogą obecnie przedstawiać niemal każdy ze zwykłych typów. Kurczą się albo rozszerzają, by dostosować się do jakiegokolwiek rozmiaru głowy. Współczesna moda i profesja często dyktują ich kształt i styl.~
+@83   = ~Ten ciemnobrązowy kaptur przeznaczony jest do noszenia na głowie i ramionach. Wykonany został przez złodzieja gnoma i iluzjonistę Breina Kasztana. Brein używał tego kaptura w czasie swoich przygód przez kilka lat, do czasu, gdy jego ukochana z lat dziecinnych przekonała go, żeby się ustatkował. Kaptur przekazał bratankowi, Chirchetowi, który z kolei oddał go w zamian za duży obszar ziemi.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Krycie się: +10%
+
+Właściwości ładunków:
+– Ociemniałość, raz dziennie
+– Migoczące barwy, raz dziennie
+
+Waga: 2~
+@84   = ~Skarabeusz dobrej woli~
+@85   = ~Amulet ten ma kształt rzeźbionego chrząszcza i można go spotkać na terenach wokół Mulhorand. Ten konkretny egzemplarz został wykonany przez kapłankę Nepthys o imieniu Ani Haloua. Używała go w negocjacjach z miejscowymi przedsiębiorcami oraz ludnością. Uważa się, że również inne podobne skarabeusze krążą po Krainach. Upodobali je sobie szczególnie kapłani Waukeen.
+
+PARAMETRY:
+
+Specjalne:
+– Zręczność: +2
+– Charyzma: +2
+
+Właściwości ładunków:
+– Przyjaciele, raz dziennie
+– Zauroczenie, raz dziennie
+
+Waga: 2~
+@86   = ~Kamień strażniczy czasu~
+@87   = ~Pierścień czarów II~
+@88   = ~Pierścień czarów II: „Dalekosiężny pierścień”
+
+Jest to ulepszona wersja słynnego pierścienia czarów.
+
+PARAMETRY:
+
+Specjalne:
+– Umożliwia zapamiętanie dwóch dodatkowych czarów maga poziomu 5., dwóch dodatkowych poziomu 6., jednego dodatkowego poziomu 7. i jednego dodatkowego poziomu 8.
+
+Waga: 0~
+@89   = ~Mikstura zmiany działania~
+@90   = ~Płyn w tej miksturze ma dziwnie mętny wygląd, którego nie udało ci się zauważyć w innych miksturach. Zdaje się wpływać na niektóre z twoich statystyk, ale nie wiesz dokładnie, na które ani w jaki sposób.
+
+PARAMETRY:
+
+Waga: 1~
+@91   = ~Mikstura przeniesienia siły~
+@92   = ~Mikstura przeniesienia życia~
+@93   = ~Mikstura wzmocnienia aury~
+@94   = ~Po całkowitym wypiciu ta dziwnie mętna mikstura zdaje się zwiększać twoją Inteligencję i Mądrość o jeden punkt oraz zapewniać 10% odporności na magię. Efekt jest natychmiastowy, a mikstura zostaje przy tym zniszczona.
+
+PARAMETRY:
+
+Waga: 1~
+@95   = ~Mikstura świętego przeniesienia~
+@96   = ~Wu Haltai +4~
+@97   = ~Katana +4: „Wu Haltai”
+
+Osoba władająca tak szlachetną kataną jak ta musi szanować obyczaje Kara-Tur oraz samuraja, który niegdyś dzierżył to ostrze w boju. Nieprzestrzeganie tego nakazu może spowodować drastyczną odmianę losu na gorsze. Ta konkretna katana ma swój odpowiednik – katanę „Wu Jen”. Mówi się, że kiedy te dwie bronie dzierży w walce ta sama osoba, staje się niewrażliwa na obrażenia.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +3
+– Regeneracja punktów życia: 1/rundę
+– Każde trafienie zmniejsza odporność na magię ofiary o 10%
+
+Obrażenia: 1k10 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 1
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 17
+– Zręczność: 17
+– Inteligencja: 12
+
+Waga: 2~
+@98   = ~Katana +3: „Wu Jen”
+
+Ta katana to obronny odpowiednik katany Wu Haltai. Mówi się, że kiedy te dwie bronie dzierży w walce ta sama osoba, staje się niewrażliwa na obrażenia.
+
+PARAMETRY:
+
+Specjalne:
+– Kondycja: +3
+– Osłona przed śmiercią (niewrażliwość na wszystkie formy magii śmierci)
+
+Właściwości ładunków:
+– Większe przywrócenie, raz dziennie
+– Uzdrowienie, raz dziennie
+
+Obrażenia: 1k10 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 1
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Wymagania:
+– Zręczność: 15
+– Inteligencja: 15
+
+Waga: 2~
+@99   = ~Wspaniała szata Ogi-Luka~
+@100  = ~Ta szata wykonana jest z mocnego materiału i zabarwiona w kolorze ciemnoniebieskim, ulubionym kolorze jej dumnego właściciela, arcymaga Ogi-Luka. Z urodzenia Sembijczyk, Ogi-Luk był potężnym człowiekiem, równie silnym ciałem, co umysłem. Jednak zwykła siła mu nie wystarczała. Chciał być wyjątkowo silny. Gdy zakładał tę szatę, dumni odsuwali się na bok, a chełpiarze milkli. Jednak mimo całej swojej dumy i umiejętności nie był w stanie pokonać mistrza odrzucania, Czerwonego Maga Neska Vhaltima. Nesk zabrał szatę jako trofeum. Później została ona skradziona i sprzedana przez pewnego śmiałego łotra.
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: -1
+– Siła: 23
+– Kondycja: 23
+– Odporność na ogień: +50%
+– Odporność na kwas: +50%
+– Odporność na magię: +15%
+– Niewrażliwość na cios w plecy
+– Niewrażliwość na zwykłe bronie
+
+Waga: 5~
+@101  = ~Rękawice kensai~
+@102  = ~Te specjalne skórzane rękawice są zaklęte tak, aby mogli je nosić zarówno kensai, jak i wszyscy inni.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Punkty życia: +15
+– Odporność na magię: +10%
+– TraK0: +2
+– TraK0 drugiej ręki: +2
+– Obrażenia: +2
+– Niewrażliwość na bronie magiczne +1
+– Jeden dodatkowy atak na rundę
+
+Waga: 1~
+@103  = ~Zbroja  żałobnika~
+@104  = ~Ta unikalna zbroja została wykonana w odległych krainach dla pewnego kara-turiańskiego samuraja z Klanu Baika. Jest zrobiona z cienkiej, sztywnej skóry, przefarbowanej na czarno. Widnieją na niej jednak insygnia w postaci kwiatu śliwy, godła Klanu Baika. Jeden raz tylko założono ją przed bitwą, a było to wówczas, gdy Baika Himuro stoczył beznadziejną walkę ze swym wrogiem, innym samurajem, który napadł na jego włości. Uważa się, że wrogi klan przejął zbroję, a potem przehandlował ją w zamian za sprzęt oblężniczy.
+
+PARAMETRY:
+
+Specjalne:
+– Zręczność: -1
+– Punkty życia: +15
+– Odporność na ogień: +25%
+– Odporność na zimno: +25%
+– Odporność na pociski: +75%
+– Niewrażliwość na cios w plecy
+– Niewrażliwość na zwykłe bronie
+– Regeneracja punktów życia: 1/rundę
+– Można zdjąć tylko po rzuceniu czaru Zdjęcie klątwy
+
+Klasa Pancerza: 0
+
+Waga: 20~
+@105  = ~Katana Yoshimo +4~
+@106  = ~To ostrze, silnie umagicznione przez mistrzów magii tajemnej z Kara-Tur, osiągnęło namiastkę świadomości wystarczającą, by pozwalać dzierżyć się wyłącznie Yoshimo. Nikt poza nim nie może używać tej wyjątkowej katany. Zapewnia ona Yoshimo nie tylko ochronę fizyczną i magiczną, ale także daje mu czas na dodatkowy atak.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +2
+– Odporność na magię: +10%
+– Jeden dodatkowy atak na rundę
+
+Obrażenia: 1k10 +4
+TraK0: +4
+Typ obrażeń: sieczne
+Opóźnienie: 3
+Rodzaj biegłości: katana
+Typ broni: 1-ręczna
+
+Waga: 5~
+
+@118  = ~Hasuno~
+@119  = ~Aino Hashimoto~
+@120  = ~Aino~
+@121  = ~Alome Nakanishi~
+@122  = ~Alome~
+@123  = ~Bazyliszek~
+@124  = ~Goniec~
+@125  = ~Wojownik berserker~
+@126  = ~Eteryczny głos~
+@127  = ~Chromatyczny smok~
+@128  = ~Większy żywiołak wody~
+@129  = ~Większy zombie~
+@130  = ~Hitomi Nakanishi~
+@131  = ~Hitomi~
+@132  = ~Straż Hashimoto~
+@133  = ~Ronin~
+@134  = ~Ronin Wakashu~
+@135  = ~Kachiko~
+@136  = ~Król~
+@137  = ~Kiotsi~
+@138  = ~Skoczek~
+@139  = ~Lulu Hashimoto~
+@140  = ~Lulu~
+@141  = ~Masaki Hayashi~
+@142  = ~Masaki~
+@143  = ~Michio Nakanishi~
+@144  = ~Michio~
+@145  = ~Momoko Nakanishi~
+@146  = ~Momoko~
+@147  = ~Najoki Nakanishi~
+@148  = ~Najoki~
+@149  = ~Niania~
+@150  = ~Straż Nakanishi~
+@151  = ~Nieumarły samuraj~
+@152  = ~Akolita Nakanishi~
+@153  = ~Ogi Hashimoto~
+@154  = ~Ogi~
+@155  = ~Otako Hashimoto~
+@156  = ~Otako~
+@157  = ~Pion~
+@158  = ~Hetman~
+@159  = ~Wieża~
+@160  = ~Sasaki Hashimoto~
+@161  = ~Sasaki~
+@162  = ~Młody wampir~
+@163  = ~Kapłan Selûne~
+@164  = ~Hsiang~
+@165  = ~Kuku~
+
+@174  = ~Eee, muszę już iść...~ [KACHIMO]
+@175  = ~Postaram się sprostać tej roli najlepiej, jak potrafię.~ [KACHIMC]
+@176  = ~Moja ręka nie zadrży!~ [KACHIBC1]
+@177  = ~Naprzód, ku chwalebnej bitwie!~ [KACHIBC2]
+@178  = ~W sam środek walki!~ [KACHIBC3]
+@179  = ~Czas sprawdzić, na co mnie stać!~ [KACHIBC4]
+@180  = ~Pokażmy im!~ [KACHIBC5]
+@181  = ~Pozwólcie, że znajdę jakieś miejsce na obóz.~ [KACHITI]
+@182  = ~Mam tu sterczeć przez cały dzień?~ [KACHIBO]
+@185  = ~Pomocy... Jestem w niebezpieczeństwie!~ [KACHIWO]
+@190  = ~Jestem gotowa... Chyba.~ [KACHISE1]
+@191  = ~Tak?~ [KACHISE2]
+@192  = ~Powiedz, czego chcesz.~ [KACHISE3]
+@193  = ~Czekam na twoje rozkazy.~ [KACHISE4]
+@194  = ~Mów śmiało.~ [KACHISE5]
+@195  = ~Twój rozkaz?~ [KACHISE6]
+@196  = ~Już się tym zajmuję.~ [KACHIAC1]
+@197  = ~Zrozumiałam.~ [KACHIAC2]
+@198  = ~Brzmi rozsądnie.~ [KACHIAC3]
+@199  = ~Tak.~ [KACHIAC4]
+@200  = ~Zgoda.~ [KACHIAC5]
+@201  = ~Mój obowiązek jest jasny.~ [KACHIAC6]
+@202  = ~Przyjęłam.~ [KACHIAC7]
+@203  = ~Tak, tak... Powiedz mi, czego chcesz.~ [KACHIRA1]
+@204  = ~Co dokładnie próbujesz osiągnąć?~ [KACHIRA2]
+@205  = ~Nie! Twoja śmierć nie pójdzie na marne!~ [KACHIRD]
+
+@211  = ~Zapytana o przeszłość, KACHIKO mówi delikatnym głosem: „Jestem Kachiko, z domu Nakanishi” i kontynuuje, opisując ci swoją odległą ojczyznę, a w jej ciemnych, migdałowych oczach pojawiają się tajemnicze błyski. Opowiada o świątyniach, których dachy są w kształcie górskich wzniesień, o ogrodach położonych pośród wielkich głazów, o dzielnych wojownikach, którzy przestrzegają kodeksu honorowego, o perłach wydobywanych z morskich głębin, o Cesarzach i milionach ludzi zamieszkujących jej ziemie. Mówi tak, nim spytasz ją: „A co, jeśli chodzi o ciebie, Kachiko?” Uśmiecha się i odpowiada: „Jestem Kachiko, z domu Nakanishi. Jestem tym, co widzisz przed sobą, przyjacielu. Spójrz na mnie, a poznasz moją przeszłość, teraźniejszość i przyszłość”.~
+
+@213  = ~No cóż, jeszcze nie wyszliśmy na prostą... Och, zaraz, przecież wyszliśmy! *śmieje się*~ [KACHIMC]
+@214  = ~Pożałujecie, że mnie zaatakowaliście... Tuż przed śmiercią!~ [KACHIBC]
+@215  = ~Nie zadzieraj ze mną!~ [KACHIHA]
+@217  = ~Czas na akcję!~ [KACHIAT]
+@218  = ~Nie wytrzymam tych obrażeń...~ [KACHIWO]
+@219  = ~Nienawidzę małych pomieszczeń.~ [KACHIDU]
+@220  = ~Powietrze jest takie świeże.~ [KACHIOU]
+@221  = ~Co za cudowny dzień.~ [KACHIDA]
+@222  = ~Spójrz na te gwiazdy.~ [KACHINI]
+@223  = ~M-hm.~ [KACHISE1]
+@224  = ~Co mogę dla ciebie zrobić?~ [KACHISE2]
+@225  = ~Tak?~ [KACHISE3]
+@226  = ~Chcesz mnie.~ [KACHISE4]
+@227  = ~Tu jestem!~ [KACHISE5]
+@228  = ~Dobry pomysł!~ [KACHIAC6]
+@229  = ~Pewnie!~ [KACHIAC1]
+@230  = ~Brzmi nieźle.~ [KACHIAC2]
+@231  = ~W porządku.~ [KACHIAC3]
+@232  = ~Z przyjemnością.~ [KACHIAC4]
+@233  = ~Aha, rozumiem.~ [KACHIAC5]
+@234  = ~Rany! Niezły cios!~ [KACHICR]
+@235  = ~Nie mogło zranić.~ [KACHIIM]
+@236  = ~Nie mogę zranić!~ [KACHIBA]
+@237  = ~Rany! Za dużo dźwigam.~ [KACHICA]
+@238  = ~A niech to!~ [KACHIFA]
+//@239  = ~Tradycyjne udźwiękowienie Kachiko~
+@240  = ~Kachiko, nie poddawaj się, pomogę ci!~
+@241  = ~Kachiko! Nieeeee!!!~
+@242  = ~Ten ołtarz wymaga użycia jakiegoś klucza.~
+@243  = ~Z tym ołtarzem nie można już nic zrobić.~
+@244  = ~Po szczegółowym badaniu ołtarza, znajdujesz pradawne wyżłobienia, tworzące słowa: „OFIARUJ MI SWE CZYNY, SIŁĘ, ŻYCIE I ŚWIĘCONĄ WODĘ”~
+@245  = ~Drzwi do podziemnego kompleksu Nakanishi są zapieczętowane. Niewidzialna ściana uniemożliwia ci wejście na to terytorium. Nakanishi są wrogo nastawieni.~
+@246  = ~Nie możesz wrócić do jaskiń. Drzwi do podziemnego kompleksu zostały zapieczętowane na zawsze.~
+@247  = ~Yoshimo! Nieeeeee!!!~
+@248  = ~Znajdę tego drania Yoshimo! Obiecuję, że go znajdę!~
+@249  = ~Przyprowadźcie mi Yoshimo!~
+
+@251  = ~Strzeż się, te potężne katany nie mogą wydostać się poza arenę walki. Ich moc z pewnością cię zniszczy.~
+@252  = ~W żaden sposób nie jesteś w stanie opuścić się przez dziurę. Może pomocna byłaby jakaś lina.~
+@253  = ~Wyjście jest magicznie zapieczętowane. Nie potrafisz go otworzyć.~
+@254  = ~Te schody są uszkodzone. Musisz poszukać innej ścieżki.~
+
+////Crossmod lines
+
+//Alternatives
+
+@300  = ~ROZDZIAŁ 4
+
+Po kilku godzinach spokojnej żeglugi dostrzegasz na horyzoncie lśniący diadem. To portal! Saemon spowalnia „Gallante”. Twój doświadczony kapitan nerwowo wprowadza statek we wrota czasu. „Athkatla” powtarza jednostajnie... i waszym oczom ukazuje się znajomy port... Jednak nie cumujecie w nim, ale obieracie kurs prosto na Brynnlaw.
+
+Aran Linvail i Sime okazali się godni zaufania. Podróż przebiega spokojnie i jeśli waszym kursem płyną inne statki, to na pewno utrzymują bezpieczną odległość. Odpoczywasz w spokoju. Wkrótce na horyzoncie pojawia się okazała wyspa. Wyglądałaby dość przyjemnie, gdyby nie rozciągający się nad nią ponury cień. Przytułek Czarowięzy wychyla się znad urwiska.~ [LEKTS03]
+@301  = ~ROZDZIAŁ 4
+
+Po kilku godzinach spokojnej żeglugi dostrzegasz na horyzoncie lśniący diadem. To portal! Saemon spowalnia „Gallante”. Twój doświadczony kapitan nerwowo wprowadza statek we wrota czasu. „Athkatla” powtarza jednostajnie... i waszym oczom ukazuje się znajomy port... Jednak nie cumujecie w nim, ale obieracie kurs prosto na Maztikę... a przynajmniej tak sądziliście.
+
+Malficus zdradził cię wykonując rozkazy Bodhi, potężnej wampirzycy, a ty znajdujesz się na brzegu Brynnlaw. Czy ci się to podoba, czy nie, teraz jesteś tutaj i jedynym sposobem na powrót jest podążanie przed siebie. Wyspa wyglądałaby dość przyjemnie, gdyby nie rozciągający się nad nią ponury cień. Nad urwiskiem wznosi się Przytułek Czarowięzy, w którego murach przetrzymywani są Imoen i Irenicus...~ [LEKTS04]
+
+////New version
+
+@400  = ~Wu Jen +3~

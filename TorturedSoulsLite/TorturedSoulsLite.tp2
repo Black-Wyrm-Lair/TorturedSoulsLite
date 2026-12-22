@@ -24,10 +24,14 @@ LANGUAGE ~English~
 ~english~
 ~TorturedSoulsLite/tra/english/setup.tra~
 
+LANGUAGE ~Polish (by SoM: Cuttooth, chisette, morgan, Evendur + Bhaart, Yarpen (TS4BP); my_summertime (TSL, EE part))~
+~polish~
+~TorturedSoulsLite/tra/polish/setup.tra~
+
 /////////////////////
 //Main Component
 /////////////////////
-BEGIN ~Tortured Souls Lite~
+BEGIN @1000
 DESIGNATED 0 LABEL ~TSL_MainComponent~
 
 /* -------------------------------------------------------------------------------------------------- *
@@ -751,21 +755,25 @@ STR_VAR
  sox_path = ~TorturedSoulsLite/audio~
 END
 
+ACTION_IF (DIRECTORY_EXISTS EVAL ~%MOD_FOLDER%/tra/%LANGUAGE%/sounds/sounds~) THEN BEGIN
+  COPY ~%MOD_FOLDER%/tra/%LANGUAGE%/sounds/sounds~ ~override~
+END
+
 //////////////////////
 //Kachiko Spawn Point
 //////////////////////
 
-BEGIN ~Kachiko appears in Irenicus Dungeon (Original)~
+BEGIN @1011
 DESIGNATED 10 LABEL ~TSL_KachikoSpawn_Dungeon~
-SUBCOMPONENT ~Kachiko Spawn Point~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+SUBCOMPONENT @1010
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 EXTEND_TOP ~AR0603.BCS~ ~TorturedSoulsLite/scripts/ar0603.baf~
 
-BEGIN ~Kachiko appears after talking with Renal~
+BEGIN @1012
 DESIGNATED 11 LABEL ~TSL_KachikoSpawn_Docks~
-SUBCOMPONENT ~Kachiko Spawn Point~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+SUBCOMPONENT @1010
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 EXTEND_TOP ~AR0300.BCS~ ~TorturedSoulsLite/scripts/ar0300.baf~
 
@@ -773,28 +781,28 @@ EXTEND_TOP ~AR0300.BCS~ ~TorturedSoulsLite/scripts/ar0300.baf~
 //Portraits
 //////////////////////////////
 
-BEGIN ~Kachiko Original Portrait (poemmaker2)~
+BEGIN @1021
 DESIGNATED 20 LABEL ~TSL_KachikoPortrait_Original~
-SUBCOMPONENT ~Kachiko Portrait~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+SUBCOMPONENT @1020
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 COPY ~TorturedSoulsLite/portraits/vpkachi1L.bmp~ ~override/vpkachiL.bmp~
 COPY ~TorturedSoulsLite/portraits/vpkachi1M.bmp~ ~override/vpkachiM.bmp~
 COPY ~TorturedSoulsLite/portraits/vpkachi1S.bmp~ ~override/vpkachiS.bmp~
 
-BEGIN ~Kachiko Alternate Portrait 1 (Enkida)~
+BEGIN @1022
 DESIGNATED 21 LABEL ~TSL_KachikoPortrait_Alt1~
-SUBCOMPONENT ~Kachiko Portrait~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+SUBCOMPONENT @1020
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 COPY ~TorturedSoulsLite/portraits/vpkachi2L.bmp~ ~override/vpkachiL.bmp~
 COPY ~TorturedSoulsLite/portraits/vpkachi2M.bmp~ ~override/vpkachiM.bmp~
 COPY ~TorturedSoulsLite/portraits/vpkachi2S.bmp~ ~override/vpkachiS.bmp~
 
-BEGIN ~Kachiko Alternate Portrait 2~
+BEGIN @1023
 DESIGNATED 22 LABEL ~TSL_KachikoPortrait_Alt2~
-SUBCOMPONENT ~Kachiko Portrait~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+SUBCOMPONENT @1020
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 COPY ~TorturedSoulsLite/portraits/vpkachi3L.bmp~ ~override/vpkachiL.bmp~
 COPY ~TorturedSoulsLite/portraits/vpkachi3M.bmp~ ~override/vpkachiM.bmp~
@@ -804,10 +812,10 @@ COPY ~TorturedSoulsLite/portraits/vpkachi3S.bmp~ ~override/vpkachiS.bmp~
 //Soundsets
 //////////////////////////////
 
-BEGIN ~Kachiko Default Soundset~
+BEGIN @1031
 DESIGNATED 30 LABEL ~TSL_KachikoSoundset_New~
-SUBCOMPONENT ~Kachiko Soundset~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+SUBCOMPONENT @1030
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 COPY_EXISTING ~vpkachi.cre~ ~override~
   SAY MORALE @174
@@ -840,7 +848,7 @@ COPY_EXISTING ~vpkachi.cre~ ~override~
   SAY SELECT_ACTION6 @201
   SAY SELECT_ACTION7 @202
   SAY SELECT_RARE1 @203
-  SAY SELECT_RARE1 @204
+  SAY SELECT_RARE2 @204
   SAY REACT_TO_DIE_GENERAL @205
   SAY CRITICAL_HIT ~~ [KACHICR]
   SAY CRITICAL_MISS ~~ [KACHIMI]
@@ -855,10 +863,14 @@ LAF HANDLE_AUDIO
  sox_path = ~TorturedSoulsLite/audio~
 END
 
-BEGIN ~Kachiko Legacy Soundset~
+ACTION_IF (DIRECTORY_EXISTS EVAL ~%MOD_FOLDER%/tra/%LANGUAGE%/sounds/ss_new~) THEN BEGIN
+  COPY ~%MOD_FOLDER%/tra/%LANGUAGE%/sounds/ss_new~ ~override~
+END
+
+BEGIN @1032
 DESIGNATED 31 LABEL ~TSL_KachikoSoundset_Old~
-SUBCOMPONENT ~Kachiko Soundset~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+SUBCOMPONENT @1030
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 COPY_EXISTING ~vpkachi.cre~ ~override~
   SAY LEADER @213
@@ -890,6 +902,14 @@ COPY_EXISTING ~vpkachi.cre~ ~override~
   SAY TARGET_IMMUNE @236
   SAY INVENTORY_FULL @237
   SAY SPELL_DISRUPTED @238
+  SAY MORALE ~~
+  SAY BATTLE_CRY3 ~~
+  SAY BATTLE_CRY4 ~~
+  SAY BATTLE_CRY5 ~~
+  SAY BORED ~~
+  SAY SELECT_ACTION7 ~~
+  SAY SELECT_RARE1 ~~
+  SAY REACT_TO_DIE_GENERAL ~~
   
 LAF HANDLE_AUDIO
  STR_VAR
@@ -898,13 +918,17 @@ LAF HANDLE_AUDIO
   sox_path = ~TorturedSoulsLite/audio~
 END
 
+ACTION_IF (DIRECTORY_EXISTS EVAL ~%MOD_FOLDER%/tra/%LANGUAGE%/sounds/ss_old~) THEN BEGIN
+  COPY ~%MOD_FOLDER%/tra/%LANGUAGE%/sounds/ss_old~ ~override~
+END
+
 ///////////////////////////////
 //Legacy Voicelines
 //////////////////////////////
 
-BEGIN ~Kachiko Legacy Voicelines~
+BEGIN @1040
 DESIGNATED 40 LABEL ~TSL_KachikoVoicelines~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 LAF HANDLE_AUDIO
  STR_VAR
@@ -913,13 +937,17 @@ LAF HANDLE_AUDIO
  sox_path = ~TorturedSoulsLite/audio~
 END
 
+ACTION_IF (DIRECTORY_EXISTS EVAL ~%MOD_FOLDER%/tra/%LANGUAGE%/sounds/vo_old~) THEN BEGIN
+  COPY ~%MOD_FOLDER%/tra/%LANGUAGE%/sounds/vo_old~ ~override~
+END
+
 ////////////////
 //NPC Portraits
 ////////////////
 
-BEGIN ~Add Portraits to Island NPCs?~
+BEGIN @1050
 DESIGNATED 50 LABEL ~TSL_MiscPortraits~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 COPY ~TorturedSoulsLite/portraits/npc~ ~override~
 
@@ -927,13 +955,13 @@ COPY ~TorturedSoulsLite/portraits/npc~ ~override~
 //Crossmod Compatability
 ///////////////////////////
 
-BEGIN ~Crossmod Content~
+BEGIN @1060
 DESIGNATED 60 LABEL ~TSL_Crossmod~
-REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) ~Please, install Tortured Souls Main Component~
+REQUIRE_PREDICATE (MOD_IS_INSTALLED ~Setup-TorturedSoulsLite.tp2~ ~0~) @1100
 
 // Alternatives
 ACTION_IF FILE_EXISTS_IN_GAME ~b!aster2.dlg~ BEGIN
-	PRINT ~Alternatives Compatability...~
+	PRINT @1061
 
   OUTER_SET TSL_Aster_Interject = STATE_WHICH_SAYS #43919 FROM ~B!ASTER2~
   OUTER_SET TSL_Mal_Interject = STATE_WHICH_SAYS 905 IN ~alternatives\%s\dialogue.tra~ FROM ~B!MAL2~
